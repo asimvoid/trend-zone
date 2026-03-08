@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Enable class-based dark mode (CORRECT) */
+@variant dark (.dark &);
+
+/* Theme configuration */
+@theme {
+  --color-primary: #000000;
+  --color-background-light: #ffffff;
+  --color-background-dark: #0a0a0a;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-signature: "Playfair Display", serif;
+
+  --radius-default: 1.5rem;
+  --radius-2xl: 2rem;
+  --radius-3xl: 3rem;
+}
